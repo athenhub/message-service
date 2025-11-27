@@ -1,4 +1,4 @@
-package com.athenhub.projectinterface;
+package com.athenhub.messageservice;
 
 import com.athenhub.commonmvc.security.AuthenticatedUser;
 import java.util.Arrays;
