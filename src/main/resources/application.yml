@@ -21,3 +21,17 @@ eureka:
     fetch-registry: true
     service-url:
       defaultZone: ${EUREKA_SERVICE_URL}
+
+
+slack:
+  bot:
+    token: ${SLACK_BOT_TOKEN}
+
+rabbit:
+  message:
+    exchange: message.exchange
+    send:
+      routing-key: message.send
+      queue: message.send.queue
+
+
