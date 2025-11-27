@@ -21,3 +21,9 @@ eureka:
     fetch-registry: true
     service-url:
       defaultZone: ${EUREKA_SERVICE_URL}
+
+
+slack:
+  bot:
+    token: ${SLACK_BOT_TOKEN}
+
